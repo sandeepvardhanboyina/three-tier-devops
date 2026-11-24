@@ -1,0 +1,60 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hyderabad City Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Welcome to Hyderabad!</h1>
+    <h2>Explore the City of Pearls</h2>
+
+    <p>
+        Discover the beautiful attractions,
+        history, and culture of Hyderabad.
+    </p>
+
+    <h3>Famous Places in Hyderabad</h3>
+
+    <ul>
+        <li>Charminar</li>
+        <li>Golconda Fort</li>
+        <li>Hussain Sagar Lake</li>
+        <li>Birla Mandir</li>
+        <li>Ramoji Film City</li>
+    </ul>
+
+    <h3>My Favorite Places</h3>
+
+<form id="place-form">
+    <input
+        type="text"
+        id="place-name"
+        placeholder="Enter a Hyderabad place"
+        required
+    >
+
+    <button type="submit">
+        Add Place
+    </button>
+</form>
+
+<button onclick="loadItems()">
+    Load Places from Database
+</button>
+
+<ul id="database-items"></ul>
+
+<button onclick="showWelcome()">
+    Explore Hyderabad
+</button>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
+

@@ -1,6 +1,10 @@
 
 pipeline {
     agent any
+    
+    options {
+    disableConcurrentBuilds()
+}
 
     environment {
         APP_SERVER = '10.0.1.229'
